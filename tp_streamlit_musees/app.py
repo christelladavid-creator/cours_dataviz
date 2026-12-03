@@ -208,4 +208,4 @@ with st.expander("Interprétation des résultats"):
 
 """)
 
-st.caption("Source : Ministère de la Culture, fréquentation des musées de France (data.gouv.fr).")
+st.caption("Source : Ministère de la Culture, fréquentation des musées de France (data.gouv.fr).   Dashboard dévéloppé par Christella DAVID")
