@@ -198,7 +198,7 @@ with c6:
 
 
 # ---------- INTERPRÉTATION ----------
-with st.expander("Interprétation des résultats et règles d'intégrité appliquées"):
+with st.expander("Interprétation des résultats"):
     st.markdown("""
 **Résultats**
 - Fréquentation stable de 2014 à 2019, forte chute en 2020 (environ -60 %, effet de la crise sanitaire), rebond en 2022, record en 2024.
