@@ -43,7 +43,7 @@ header, footer {visibility:hidden;}
 # ---------- DONNÉES ----------
 @st.cache_data
 def charger_donnees():
-    df = pd.read_csv("musees.csv", sep=";")
+    df = pd.read_csv(Path(__file__).parent / "musees.csv", sep=";")
     for c in ["annee", "total", "payant", "gratuit", "individuel", "scolaires",
               "groupes_hors_scolaires", "moins_18_ans_hors_scolaires", "_18_25_ans"]:
         df[c] = pd.to_numeric(df[c], errors="coerce")
