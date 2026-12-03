@@ -2,7 +2,7 @@
 
 **Christella DAVID — Santatriniaina RASOLOFOMANANA — VCOD Gr33**
 
-![Top 10 des communes les moins disponibles en Vélib'](image1.png)
+![Top 10 des communes les moins disponibles en Vélib'](image/image1.png)
 
 **Source de données :** [Jeu de données – Vélib' – Vélos et bornes – Disponibilité temps réel | data.gouv.fr](https://www.data.gouv.fr/datasets/velib-velos-et-bornes-disponibilite-temps-reel)
 
