@@ -72,6 +72,7 @@ def nombre(n):
 
 # ---------- FILTRES ----------
 st.sidebar.header("Explorer")
+
 regions = sorted(df["region"].dropna().unique())
 toutes = st.sidebar.checkbox("Toutes les régions", value=True)
 if toutes:
@@ -113,7 +114,7 @@ st.markdown("""
 </div>""", unsafe_allow_html=True)
 
 variation = f"{der['variation']:+.1f} %" if pd.notna(der["variation"]) else "n.d."
-cartes = [(f"VISITEURS EN {der['annee']}", nombre(der["total"]), CORAIL),
+cartes = [(f"VISITEURS EN {int(der['annee'])}", nombre(der["total"]), CORAIL),
           ("ÉVOLUTION ANNUELLE", variation, LILAS),
           ("MUSÉES RÉPONDANTS", nombre(der["nb_musees"]), PISTACHE),
           ("RECORD DE LA PÉRIODE", nombre(par_annee["total"].max()), SAFRAN)]
@@ -175,6 +176,7 @@ with c4:
 
 # ---------- LIGNE 3 : MUSÉES ET TERRITOIRES ----------
 c5, c6 = st.columns(2)
+
 with c5:
     fig = px.bar(df_ref.nlargest(10, "total"), x="total", y="nom_du_musee", orientation="h",
                  title=f"Top 10 des musées · {annee_ref}", hover_data=["ville"],
@@ -193,3 +195,17 @@ with c6:
     fig.update_xaxes(rangemode="tozero")
     fig.update_yaxes(categoryorder="total ascending", dtick=1)
     st.plotly_chart(style(fig), use_container_width=True, config={"displayModeBar": False})
+
+
+# ---------- INTERPRÉTATION ----------
+with st.expander("Interprétation des résultats et règles d'intégrité appliquées"):
+    st.markdown("""
+**Résultats**
+- Fréquentation stable de 2014 à 2019, forte chute en 2020 (environ -60 %, effet de la crise sanitaire), rebond en 2022, record en 2024.
+- La reprise est surtout portée par les entrées payantes : le gratuit revient seulement à son niveau d'avant-crise.
+- La fréquentation est très concentrée : l'Île-de-France représente environ 60 % des visites, et le Louvre et Versailles environ un quart du total.
+- Limite : le nombre de musées répondants change selon les années, ce qui peut influencer les évolutions (case de filtre dédiée).
+
+""")
+
+st.caption("Source : Ministère de la Culture, fréquentation des musées de France (data.gouv.fr).")
