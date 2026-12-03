@@ -41,9 +41,10 @@ Le tableau de bord est organisé en quatre onglets, chacun répondant à une par
 - Les visiteurs individuels représentent la majorité des entrées déclarées.
 - La fréquentation est très concentrée : quelques grands musées parisiens (Louvre, Versailles, Orsay) et la région Île-de-France captent une grande partie des visites.
 
-## Limites
+## Limites et difficultés
 - Le nombre de musées répondants varie selon les années (il est plus faible en 2024 que le nombre de musées présents sur toute la période), ce qui peut influencer certaines variations.
 - Les catégories de public ne sont pas toujours renseignées : leur somme peut être inférieure au total.
+- Découverte de streamlit donc la prise en main a pris du temps
 
 ## Règles d'intégrité graphique appliquées
 - **Règle 17 (échelle appropriée)** : l'axe des lignes et des barres commence à 0.
