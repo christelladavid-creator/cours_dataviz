@@ -7,8 +7,8 @@ library(ggplot2)
 library(patchwork)
 library(scales)
 
-# 1. Charger le CSV (modifier ce chemin si besoin)
-fichier <- 'C:/Users/ChristellaDAVID/OneDrive - Université de Paris/BUT3/dataviz web/tp6/owid-co2-data.csv'
+# 1. Charger le CSV (télécharger le fichier et modifier ce chemin si besoin)
+fichier <- 'owid-co2-data.csv'
 if (!file.exists(fichier)) stop('CSV introuvable : verifie le chemin fichier.')
 d <- read_csv(fichier, show_col_types = FALSE)
 champs <- c('country','iso_code','year','co2','co2_per_capita','cumulative_co2')
