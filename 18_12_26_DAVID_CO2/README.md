@@ -28,7 +28,7 @@ Le périmètre concerne principalement le CO₂ des combustibles fossiles et de 
 
 ![Émissions totales et émissions par habitant](../image/Rplot.png)
 
-**Ce que je compare.** Les **huit pays ayant les émissions totales les plus élevées** en 2025 sont affichés deux fois : à gauche en millions de tonnes, à droite en tonnes par habitant. Les pays restent identiques, seul l'indicateur change.
+**Ce que je compare.** Les **huit pays ayant les émissions totales les plus élevées** en 2025 sont affichés deux fois : à droite en millions de tonnes, à gauche en tonnes par habitant. Les pays restent identiques, seul l'indicateur change.
 
 **Ce que cela signifie.** Le classement en volume montre les contributions annuelles les plus importantes. Celui par habitant rapporte ces émissions à la taille de la population. Un pays peut donc occuper une place élevée dans le premier sans avoir le même rang dans le second. **Le panneau par habitant n'est pas un classement mondial des huit premiers pays par habitant.**
 
