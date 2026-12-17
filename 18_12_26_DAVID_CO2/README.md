@@ -85,15 +85,6 @@ Je me suis appuyée sur les recommandations du [cours GoldenViz](https://goldenv
 
 L'amélioration ne consiste pas à rendre chaque figure plus spectaculaire, mais à **éviter qu'un choix graphique suggère une conclusion non justifiée**.
 
-## Limites de l'analyse
-
-- Les émissions sont attribuées au **territoire de production**, pas nécessairement au pays qui consomme les biens fabriqués.
-- Le jeu d'indicateurs étudié ne couvre **ni tous les gaz à effet de serre, ni les émissions dues au changement d'usage des sols**.
-- Les émissions **par habitant** sont des moyennes : elles masquent les différences entre personnes et secteurs.
-- Le classement de la figure 1 dépend de la **sélection des huit pays** ; la figure 3 compare volontairement **six pays**.
-- Les séries et les chiffres récents peuvent être **révisés** par les producteurs de données. Les conclusions chiffrées doivent être relues après toute mise à jour du CSV.
-- Les émissions historiques cumulées sont un indicateur utile du passé, mais elles ne résument pas à elles seules les responsabilités climatiques.
-
 ## Conclusion
 
 Au début, la question semblait simple : « qui émet le plus ? ». Les quatre figures montrent pourquoi il faut la préciser. **Le volume annuel** mesure le poids actuel d'un pays ; **le chiffre par habitant** change la base de comparaison ; **la période et le cumul historique** apportent une autre lecture ; enfin, **l'échelle** peut amplifier visuellement une différence réelle.
