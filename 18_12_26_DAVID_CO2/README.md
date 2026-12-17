@@ -100,22 +100,6 @@ Au début, la question semblait simple : « qui émet le plus ? ». Les quatre f
 
 Je retiens qu'un graphique n'est pas seulement une façon de montrer des nombres. C'est aussi une suite de décisions. Pour communiquer sans induire en erreur, il faut rendre ces décisions visibles et choisir la représentation qui correspond vraiment à la question posée.
 
-## Reproduire l'analyse
-
-Le dépôt contient le **script R**, ce README et les **quatre images PNG**. Les données restent en local.
-
-1. Télécharger le CSV depuis [Our World in Data](https://github.com/owid/co2-data).
-2. Adapter la variable `fichier` au début du script R pour pointer vers le CSV local.
-3. Installer les bibliothèques si nécessaire :
-
-   ```r
-   install.packages(c('readr', 'dplyr', 'tidyr', 'ggplot2', 'patchwork', 'scales'))
-   ```
-
-4. Dans RStudio, exécuter le script `co2_christella_final.R` et afficher `p1`, `p2`, `p3`, `p4` avec `print(p1)` etc.
-5. Enregistrer manuellement les figures en PNG sous les noms `Rplot.png`, `Rplot1.png`, `Rplot2.png`, `Rplot3.png` dans `cours_dataviz/image/`.
-
-**Organisation supposée pour les liens d'images :** ce `README.md` se trouve à la racine du dépôt, au même niveau que le dossier `cours_dataviz/`. Si tu places le README ailleurs, adapte les chemins relatifs des quatre images.
 
 ### Références
 
