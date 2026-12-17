@@ -36,7 +36,7 @@ Le périmètre concerne principalement le CO₂ des combustibles fossiles et de 
 
 ## 02. Une période choisie peut inverser le constat
 
-![Évolution des émissions du Japon selon la période observée](../image/Rplot1.png)
+![Évolution des émissions du Japon selon la période observée](../image/Rplot01.png)
 
 **Ce que je compare.** Une seule courbe représente les émissions annuelles du **Japon de 1990 à 2025**. Deux plages colorées distinguent **1990–2005** et **2005–2025** ; les années charnières sont signalées.
 
@@ -46,7 +46,7 @@ Le périmètre concerne principalement le CO₂ des combustibles fossiles et de 
 
 ## 03. Les émissions d'aujourd'hui ne racontent pas tout le passé
 
-![Parts annuelles et cumulées des émissions mondiales](../image/Rplot2.png)
+![Parts annuelles et cumulées des émissions mondiales](../image/Rplot02.png)
 
 **Ce que je compare.** Pour **six pays sélectionnés** (Chine, États-Unis, Inde, Russie, Allemagne et Royaume-Uni), les barres opposent leur **part des émissions mondiales de 2025** à leur **part des émissions historiques cumulées**.
 
@@ -56,7 +56,7 @@ Le périmètre concerne principalement le CO₂ des combustibles fossiles et de 
 
 ## 04. Des chiffres exacts peuvent donner une fausse impression
 
-![Axe tronqué comparé à un axe commençant à zéro](../image/Rplot3.png)
+![Axe tronqué comparé à un axe commençant à zéro](../image/Rplot03.png)
 
 **Ce que je compare.** Les émissions annuelles des **États-Unis en 1990 et en 2025** sont représentées deux fois, avec les **mêmes valeurs**.
 
