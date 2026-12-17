@@ -15,14 +15,8 @@ J'ai choisi quatre figures complémentaires. Elles permettent de comparer les in
 
 ## Données et méthode
 
-Le script `TP6_DAVID_CO2.R` lit localement le fichier `owid-co2-data.csv` d'Our World in Data. **Le CSV n'est pas publié sur GitHub.** Les comparaisons principales portent sur **2025**, à condition que cette année soit disponible dans la version téléchargée.
+Pour cette analyse, j'ai utilisé les données de **Our World in Data** sur les émissions de CO₂. J'ai principalement travaillé sur l'année **2025**, tout en utilisant des données historiques pour certaines comparaisons. Les graphiques présentent les émissions totales, par habitant et cumulées, en conservant uniquement les pays et en excluant les regroupements géographiques. J'ai réalisé le traitement et les graphiques avec **R**.
 
-- `co2` : émissions territoriales annuelles de CO₂, en **millions de tonnes (Mt)**.
-- `co2_per_capita` : émissions territoriales annuelles **par habitant**, en tonnes.
-- `cumulative_co2` : émissions territoriales **cumulées** depuis le début de la série historique disponible.
-- `country`, `year`, `iso_code` : identification des pays et des années. Les agrégats OWID sont exclus des comparaisons entre pays.
-
-Le périmètre concerne principalement le CO₂ des combustibles fossiles et de l'industrie, **hors changement d'usage des sols**. Les valeurs manquantes ne sont pas assimilées à zéro. Les sélections de pays varient selon la question, et sont précisées sous chaque figure.
 
 ## 01. Deux mesures, deux lectures du même groupe
 
