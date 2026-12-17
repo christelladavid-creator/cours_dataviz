@@ -15,7 +15,7 @@ J'ai choisi quatre figures complémentaires. Elles permettent de comparer les in
 
 ## Données et méthode
 
-Le script `co2_christella_final.R` lit localement le fichier `owid-co2-data.csv` d'Our World in Data. **Le CSV n'est pas publié sur GitHub.** Les comparaisons principales portent sur **2025**, à condition que cette année soit disponible dans la version téléchargée.
+Le script `TP6_DAVID_CO2.R` lit localement le fichier `owid-co2-data.csv` d'Our World in Data. **Le CSV n'est pas publié sur GitHub.** Les comparaisons principales portent sur **2025**, à condition que cette année soit disponible dans la version téléchargée.
 
 - `co2` : émissions territoriales annuelles de CO₂, en **millions de tonnes (Mt)**.
 - `co2_per_capita` : émissions territoriales annuelles **par habitant**, en tonnes.
